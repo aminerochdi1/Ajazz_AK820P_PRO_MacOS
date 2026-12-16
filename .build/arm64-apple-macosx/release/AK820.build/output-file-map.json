@@ -1,0 +1,97 @@
+{
+  "": {
+    "dependencies": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/AK820.d",
+    "object": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/AK820.o",
+    "swift-dependencies": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/master.swiftdeps"
+  },
+  "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/Sources/AK820/AK820App.swift": {
+    "object": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/AK820App.swift.o",
+    "swiftmodule": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/AK820App~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/AK820App.swiftdeps",
+    "diagnostics": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/AK820App.dia"
+  },
+  "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/Sources/AK820/AudioCapture.swift": {
+    "object": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/AudioCapture.swift.o",
+    "swiftmodule": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/AudioCapture~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/AudioCapture.swiftdeps",
+    "diagnostics": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/AudioCapture.dia"
+  },
+  "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/Sources/AK820/BLEMonitor.swift": {
+    "object": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/BLEMonitor.swift.o",
+    "swiftmodule": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/BLEMonitor~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/BLEMonitor.swiftdeps",
+    "diagnostics": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/BLEMonitor.dia"
+  },
+  "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/Sources/AK820/ContentView.swift": {
+    "object": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/ContentView.swift.o",
+    "swiftmodule": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/ContentView.swiftdeps",
+    "diagnostics": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/ContentView.dia"
+  },
+  "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/Sources/AK820/HotKeys.swift": {
+    "object": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/HotKeys.swift.o",
+    "swiftmodule": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/HotKeys~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/HotKeys.swiftdeps",
+    "diagnostics": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/HotKeys.dia"
+  },
+  "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/Sources/AK820/InfoScreen.swift": {
+    "object": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/InfoScreen.swift.o",
+    "swiftmodule": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/InfoScreen~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/InfoScreen.swiftdeps",
+    "diagnostics": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/InfoScreen.dia"
+  },
+  "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/Sources/AK820/KeyLayout.swift": {
+    "object": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/KeyLayout.swift.o",
+    "swiftmodule": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/KeyLayout~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/KeyLayout.swiftdeps",
+    "diagnostics": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/KeyLayout.dia"
+  },
+  "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/Sources/AK820/Keyboard.swift": {
+    "object": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/Keyboard.swift.o",
+    "swiftmodule": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/Keyboard~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/Keyboard.swiftdeps",
+    "diagnostics": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/Keyboard.dia"
+  },
+  "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/Sources/AK820/KeyboardHID.swift": {
+    "object": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/KeyboardHID.swift.o",
+    "swiftmodule": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/KeyboardHID~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/KeyboardHID.swiftdeps",
+    "diagnostics": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/KeyboardHID.dia"
+  },
+  "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/Sources/AK820/LiveFrames.swift": {
+    "object": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/LiveFrames.swift.o",
+    "swiftmodule": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/LiveFrames~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/LiveFrames.swiftdeps",
+    "diagnostics": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/LiveFrames.dia"
+  },
+  "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/Sources/AK820/MediaMonitor.swift": {
+    "object": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/MediaMonitor.swift.o",
+    "swiftmodule": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/MediaMonitor~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/MediaMonitor.swiftdeps",
+    "diagnostics": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/MediaMonitor.dia"
+  },
+  "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/Sources/AK820/Models.swift": {
+    "object": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/Models.swift.o",
+    "swiftmodule": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/Models~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/Models.swiftdeps",
+    "diagnostics": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/Models.dia"
+  },
+  "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/Sources/AK820/Protocol.swift": {
+    "object": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/Protocol.swift.o",
+    "swiftmodule": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/Protocol~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/Protocol.swiftdeps",
+    "diagnostics": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/Protocol.dia"
+  },
+  "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/Sources/AK820/ScreenImage.swift": {
+    "object": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/ScreenImage.swift.o",
+    "swiftmodule": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/ScreenImage~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/ScreenImage.swiftdeps",
+    "diagnostics": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/ScreenImage.dia"
+  },
+  "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/Sources/AK820/Theme.swift": {
+    "object": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/Theme.swift.o",
+    "swiftmodule": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/Theme~partial.swiftmodule",
+    "swift-dependencies": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/Theme.swiftdeps",
+    "diagnostics": "/Volumes/ORICO/Downloads/AJAZZ_AK820 Pro/AK820App/.build/arm64-apple-macosx/release/AK820.build/Theme.dia"
+  }
+}
